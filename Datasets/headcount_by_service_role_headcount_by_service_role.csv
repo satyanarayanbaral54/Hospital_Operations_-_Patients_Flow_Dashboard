@@ -1,0 +1,13 @@
+﻿Dept Filter,Role,Service,Service Clean,Headcount
+True,doctor,emergency,emergency,5
+True,nurse,emergency,emergency,19
+True,nursing_assistant,emergency,emergency,5
+True,doctor,general_medicine,general_medicine,3
+True,nurse,general_medicine,general_medicine,19
+True,nursing_assistant,general_medicine,general_medicine,5
+True,doctor,icu,icu,6
+True,nurse,icu,icu,18
+True,nursing_assistant,icu,icu,8
+True,doctor,surgery,surgery,4
+True,nurse,surgery,surgery,13
+True,nursing_assistant,surgery,surgery,5
